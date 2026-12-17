@@ -130,15 +130,3 @@ const fadeObs = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); fadeObs.unobserve(e.target); } });
 }, { threshold: .12 });
 document.querySelectorAll('.fade').forEach(el => fadeObs.observe(el));
-
-/* ---------- Vidéo YouTube : remplir data-youtube-id dans video.html ---------- */
-const frame = document.querySelector('.video-frame');
-const vid = (frame && frame.dataset.youtubeId || '').trim();
-if (vid) {
-  const iframe = document.createElement('iframe');
-  iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vid) + '?rel=0';
-  iframe.title = 'Vidéo de présentation de Théo Vanroy';
-  iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-  iframe.allowFullscreen = true;
-  frame.replaceChildren(iframe);
-}
