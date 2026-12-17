@@ -152,7 +152,7 @@ button { font: inherit; color: inherit; }
 .stat-num small { font-size: .55em; color: var(--green-dark); }
 .stat-label { color: var(--muted); font-size: .92rem; }
 
-.tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .tile {
   position: relative; display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--ink);
   background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px 30px 26px; box-shadow: var(--shadow);
@@ -392,26 +392,6 @@ button { font: inherit; color: inherit; }
 .fixes li { position: relative; padding-left: 30px; }
 .fixes li::before { content: "✓"; position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; background: var(--green-soft); color: var(--green-dark); font-weight: 800; font-size: .75rem; }
 
-/* Emplacement à compléter (à remplacer avant l'envoi au prof) */
-.todo { background: #fff4c2; border: 1px dashed #d9a400; color: #6b5200; border-radius: 6px; padding: 1px 6px; font-weight: 600; }
-
-/* ============ Page I.A. ============ */
-.article-card { display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: start; margin-bottom: 30px; border-top: 5px solid var(--need); }
-.article-icon { font-size: 2rem; width: 62px; height: 62px; display: grid; place-items: center; border-radius: 16px; background: #eef3fb; }
-.article-card dl { margin: 0; display: grid; gap: 8px; }
-.article-card dt { font-size: .76rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
-.article-card dd { margin: 0 0 6px; }
-.ia-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
-.ia-card .acc-inner p, .ia-card .acc-inner li { color: var(--muted); }
-.ia-card .acc-inner ul { padding-left: 20px; margin: 0 0 1em; }
-.ia-card .acc-inner li { margin-bottom: 6px; }
-.ia-card .acc-inner li strong, .ia-card .acc-inner p strong { color: var(--ink); }
-.ia-card .force-icon { flex: none; }
-.ia-card > .acc-btn { gap: 16px; }
-.ia-conclusion { margin-top: 30px; text-align: center; background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: rgba(255, 255, 255, .88); border-radius: 20px; padding: 34px 28px; }
-.ia-conclusion .big { font-size: clamp(1.3rem, 2.6vw, 1.7rem); font-weight: 800; color: #fff; font-style: italic; margin-bottom: 10px; }
-.ia-conclusion .big span { color: var(--mint); }
-.ia-conclusion p:last-child { max-width: 680px; margin-inline: auto; }
 
 /* ============ Expériences ============ */
 .exp-list { display: grid; gap: 22px; }
@@ -503,7 +483,7 @@ button { font: inherit; color: inherit; }
   .stats { grid-template-columns: 1fr 1fr; }
   .stat:nth-child(2) { border-right: 0; }
   .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
-  .tiles, .about-grid, .swot, .cards-3, .mail-compare, .ia-grid { grid-template-columns: 1fr; }
+  .tiles, .about-grid, .swot, .cards-3, .mail-compare { grid-template-columns: 1fr; }
   .mail-arrow { transform: rotate(90deg); margin: -4px auto; }
   .steps { grid-template-columns: 1fr 1fr; }
   .section { padding: 52px 0; }
@@ -513,7 +493,7 @@ button { font: inherit; color: inherit; }
 @media (max-width: 560px) {
   body { font-size: 16px; }
   .moti-grid { grid-template-columns: 1fr 1fr; }
-  .fixes-grid, .article-card { grid-template-columns: 1fr; }
+  .fixes-grid { grid-template-columns: 1fr; }
   .exp > .acc-btn { padding: 20px; gap: 14px; }
   .exp > .acc-panel .acc-inner { padding: 0 20px; }
   .exp-num { width: 48px; height: 48px; font-size: 1.05rem; }
