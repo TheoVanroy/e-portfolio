@@ -381,7 +381,14 @@ button { font: inherit; color: inherit; }
 .fixes h3 { margin-bottom: 6px; }
 .fixes > p { color: var(--muted); }
 .fixes-takeaway { margin: 20px 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink) !important; }
-.fixes ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 22px; }
+.fixes ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.fixes-grid { display: grid; grid-template-columns: 1fr 1.35fr; gap: 30px; }
+.fixes-grid h3 { font-size: 1.1rem; margin-bottom: 12px; }
+.fixes ul.improved li::before { content: "↗"; background: #eef3fb; color: var(--need); }
+.fixes-takeaway + .fixes-takeaway { border-top: 0; padding-top: 0; margin-top: 12px; }
+.mail-body ul { margin: 0 0 .8em; padding-left: 22px; }
+.mail-body li { margin-bottom: 2px; }
+.mail-sign { color: var(--muted); font-size: .92rem; }
 .fixes li { position: relative; padding-left: 30px; }
 .fixes li::before { content: "✓"; position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; background: var(--green-soft); color: var(--green-dark); font-weight: 800; font-size: .75rem; }
 
@@ -506,7 +513,7 @@ button { font: inherit; color: inherit; }
 @media (max-width: 560px) {
   body { font-size: 16px; }
   .moti-grid { grid-template-columns: 1fr 1fr; }
-  .fixes ul, .article-card { grid-template-columns: 1fr; }
+  .fixes-grid, .article-card { grid-template-columns: 1fr; }
   .exp > .acc-btn { padding: 20px; gap: 14px; }
   .exp > .acc-panel .acc-inner { padding: 0 20px; }
   .exp-num { width: 48px; height: 48px; font-size: 1.05rem; }
