@@ -97,6 +97,9 @@ button { font: inherit; color: inherit; }
   animation: float 6s ease-in-out infinite;
 }
 .photo-frame img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: var(--navy-2); }
+.photo-clip { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: var(--navy-2); }
+/* Recadrage de la photo LinkedIn : zoom centré sur le visage */
+.photo-frame img.photo-zoom { border-radius: 0; transform: scale(1.4); transform-origin: 41% 26%; }
 @keyframes float { 50% { transform: translateY(-10px); } }
 
 /* ============ En-tête des sous-pages ============ */

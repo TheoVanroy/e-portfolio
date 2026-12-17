@@ -50,8 +50,10 @@
     </div>
     <div class="hero-photo fade">
       <div class="photo-frame">
-        <img src="assets/photo.jpg" alt="Photo de Théo Vanroy" width="360" height="360"
-             onerror="this.onerror=null;this.src='assets/photo-placeholder.svg';">
+        <div class="photo-clip">
+          <img class="photo-zoom" src="assets/photo.jpg" alt="Photo de Théo Vanroy" width="360" height="360"
+               onerror="this.onerror=null;this.classList.remove('photo-zoom');this.src='assets/photo-placeholder.svg';">
+        </div>
       </div>
     </div>
   </div>
